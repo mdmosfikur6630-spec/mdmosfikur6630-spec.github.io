@@ -1,26 +1,53 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mosfikur — Vibe Coder &amp; Dev | Crypto &amp; NFTs</title><link rel="icon" href="data:,">
+<title>Mosfikur Rahman — Web3 developer &amp; vibe coder</title>
+<meta name="description" content="Mosfikur Rahman builds open-source tools for TapeOut. Explore TapeDB, TapeIndex and TapeSynth.">
+<link rel="icon" href="avatar.png">
 <style>
 @font-face{font-family:DM;src:url(dm.woff2);font-weight:100 1000;font-display:swap}
 *{box-sizing:border-box}html{scroll-behavior:smooth;--ink:#1d1d1b;--accent:#ff5722;--line:#cecec5;background:#f7f6ef;color:var(--ink);font:500 16px DM,Arial,sans-serif}body,h1,h2,p{margin:0}body{width:min(88%,1360px);margin:auto}a{color:inherit;text-decoration:none}a:hover,summary:hover{color:#bd390b}header,nav,.brand,.pill,.actions,.bar,footer,.status,.caption,summary{display:flex;align-items:center}header,.bar,footer,summary{justify-content:space-between}header{height:94px;border-bottom:1px solid var(--line)}nav{gap:3vw;font-size:15px}nav a{padding:14px 0}.brand{font-size:22px;font-weight:800;letter-spacing:-1px;gap:10px}.brand svg{width:34px;height:34px;stroke:var(--accent);stroke-width:5}.pill{border:1px solid;gap:22px;padding:0 22px;height:46px;border-radius:40px;font-size:15px;font-weight:650;transition:.2s}.pill:hover,.primary:hover{background:var(--accent);border-color:var(--accent);color:#181818}.pill span{font-size:21px;font-weight:450}.hero{display:grid;grid-template-columns:44% 56%;align-items:center;min-height:clamp(610px,calc(100svh - 182px),840px);padding:34px 0}.mono{font:600 12px 'Courier New',monospace;letter-spacing:1.1px;text-transform:uppercase}.status{gap:12px}.status:before{content:'';width:9px;height:9px;background:#309958;box-shadow:0 0 0 4px #dcebdc;border-radius:50%;margin-left:4px}h1{font-size:min(9.4vw,145px);letter-spacing:-.088em;font-weight:700;line-height:.84;margin:32px 0 28px -.05em}em{font-style:normal;color:var(--accent)}.role{font-size:clamp(21px,2vw,32px);letter-spacing:-.045em}.actions{gap:26px;margin-top:36px}.primary{background:var(--ink);border-color:var(--ink);color:white;height:54px;padding:0 26px}.link{font-size:15px;padding:12px 0;text-decoration:underline;text-underline-offset:6px}.stage{position:relative;width:100%;aspect-ratio:1.12;isolation:isolate}.stage:before{position:absolute;content:'';inset:0;background:radial-gradient(#b6b6aa .85px,transparent 1px) center/20px 20px;mask-image:radial-gradient(ellipse,black 32%,#0009 65%,transparent 77%);z-index:-2}.stage:after{content:'';position:absolute;bottom:5%;left:28%;width:44%;height:9%;background:radial-gradient(ellipse,#54260844,transparent 70%);filter:blur(5px);z-index:-1}.stage i{position:absolute;left:6%;top:10%;color:#8a8a7d;font:21px monospace}.stage i:nth-child(even){left:94%}.stage i:nth-child(n+3){top:86%}canvas,.still{position:absolute;width:100%;height:100%;object-fit:contain;touch-action:pan-y;cursor:grab}canvas:active{cursor:grabbing}.bar{height:88px;border-bottom:1px solid var(--line);color:#60605a}.caption{gap:12px;justify-content:center;width:56%}button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;color:inherit;cursor:pointer;font:700 14px DM}button:hover{background:#e6e5dc}.row{display:grid;grid-template-columns:34% 66%;padding:90px 0;border-bottom:1px solid var(--line)}h2{font-size:22px;letter-spacing:-.04em}h2 em{font:14px monospace;margin-right:15px}.bio,summary{font-size:clamp(28px,3.2vw,53px);line-height:1.2;letter-spacing:-.05em;font-weight:550}.skills{display:flex;flex-wrap:wrap;gap:10px}.skills span{padding:12px 21px;border:1px solid var(--line);border-radius:40px;font-size:18px}details+details{border-top:1px solid var(--line);margin-top:24px;padding-top:24px}summary{cursor:pointer;list-style:none;gap:15px}summary::-webkit-details-marker{display:none}summary:after{content:'+';color:#cb3b08}details[open] summary:after{content:'−'}details p{font-size:19px;line-height:1.6;color:#595952;max-width:580px;padding:20px 0}#contact a{font-size:clamp(22px,5vw,80px);letter-spacing:-.06em}footer{height:110px}
 @media(max-width:760px){header{height:auto;flex-wrap:wrap;padding:18px 0 0}nav{order:3;width:100%;justify-content:space-between;margin-top:8px}header .pill{padding:0 17px;gap:12px}.hero{display:flex;flex-direction:column;align-items:stretch;padding:42px 0 0;min-height:0}h1{font-size:21vw;margin:24px 0 20px}.actions{margin-top:22px;gap:20px}.primary{padding:0 19px;gap:15px;height:48px}.stage{margin:12px auto 0;max-width:480px}.bar{height:70px}.caption{width:100%}.bar>a{display:none}.row{display:block;padding:52px 0}h2{margin-bottom:26px}.skills span{font-size:16px;padding:10px 16px}#contact a{font-size:7vw}.mono{font-size:11px}.brand{font-size:19px}.brand svg{width:29px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+:focus-visible{outline:3px solid #ae390d;outline-offset:4px}
+.status:before{background:var(--accent);box-shadow:none;border-radius:0;margin:0}
+.hero{grid-template-columns:50% 50%;min-height:0;padding:4vw 0 0}
+h1{font-size:min(10.65vw,163px);line-height:.86}
+.role{font-size:clamp(18px,1.65vw,25px);line-height:1.36;letter-spacing:-.035em;color:#44443e;max-width:33ch;text-wrap:pretty}
+.caption{width:50%}button{min-width:44px;min-height:44px}
+.row{grid-template-columns:27% 73%;padding:48px 0 64px}
+.project{display:grid;grid-template-columns:46px 26% 1fr auto;align-items:center;gap:2vw;border-bottom:1px solid var(--line);padding:28px 0}
+.project:first-child{padding-top:0}
+.project svg{width:100%;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+h3{font-size:clamp(23px,2.15vw,34px);letter-spacing:-.05em;margin:0}
+.project p,.note{font-size:clamp(16px,1.22vw,19px);color:#53534c;line-height:1.5;font-weight:450;letter-spacing:-.015em}
+.project em{font-size:28px;color:#ad380d}
+.note{display:inline-block;margin-top:20px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#9e9e93}
+#contact div{display:flex;gap:26px;flex-wrap:wrap}#contact a{font-size:clamp(24px,3vw,45px)}
+@media(max-width:760px){h1{font-size:min(20vw,114px)}.hero{padding-top:36px}.caption{width:100%}.stage{margin-top:36px}.row{padding:32px 0 42px}.project{grid-template-columns:36px 1fr 26px;gap:8px 15px;padding:22px 0}.project p{grid-column:2/4}.project em{grid-area:1/3}.actions{gap:15px}.link{font-size:14px}.primary{padding:0 15px;gap:10px}.mono{letter-spacing:.6px}.skills span{font-size:14px;padding:8px 12px}}
+@media(max-width:420px){.project p{grid-column:1/4}}
 </style></head>
 <body id="top">
-<header><a class="brand" href="#top"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 0v36M0 18h36M9 2.4l18 31.2M2.4 9l31.2 18M9 33.6L27 2.4M2.4 27L33.6 9"/></svg>Mosfikur</a><nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a></nav><a class="pill" href="#contact">Contact <span>↗</span></a></header>
-<main><div class="hero"><div><div class="mono status">Crypto &amp; NFTs</div><h1>Mosfikur<em>.</em></h1><p class="role">Vibe Coder &amp; Dev</p><div class="actions"><a class="pill primary" href="#projects">View ideas <span>↓</span></a><a class="link" href="#about">About me</a></div></div>
+<header><a class="brand" href="#top"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 0v36M0 18h36M9 2.4l18 31.2M2.4 9l31.2 18M9 33.6L27 2.4M2.4 27L33.6 9"/></svg>mosfik_eth</a><nav><a href="#projects">Work</a><a href="#about">About</a><a href="#skills">Skills</a></nav><a class="pill" href="#contact">Contact <span>↗</span></a></header>
+<main><div class="hero"><div><div class="mono status">Web3 developer / Vibe coder</div><h1>Mosfikur<br>Rahman<em>.</em></h1><p class="role">I build tools for TapeOut, from a local-first database to a circuit designer that runs in your browser.</p><div class="actions"><a class="pill primary" href="#projects">See work <span>↓</span></a><a class="link" href="https://x.com/mosfik_eth">@mosfik_eth ↗</a></div></div>
 <div class="stage"><i aria-hidden="true">+</i><i aria-hidden="true">+</i><i aria-hidden="true">+</i><i aria-hidden="true">+</i><canvas tabindex="0" aria-label="Floating orange robot. Drag or use left and right arrows to rotate."></canvas></div></div>
-<div class="bar mono"><a href="#about">↓ &nbsp; Scroll to explore</a><div class="caption"><svg width="26" height="20" viewBox="0 0 26 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M8 6C-4 9 3 16 13 16S30 9 18 6M9 12l4 4-4 4"/></svg>Drag to rotate <button aria-label="Pause motion">Ⅱ</button></div></div>
-<section class="row" id="about"><h2><em>01</em>About</h2><p class="bio">I’m Mosfikur, a vibe coder and dev focused on crypto and NFTs. I use AI to turn ideas into web prototypes, then tweak the code until the interactions feel right.</p></section>
-<section class="row" id="skills"><h2><em>02</em>Skills</h2><div class="skills"><span>Web3</span><span>Crypto</span><span>NFTs</span><span>Vibe coding</span><span>AI-assisted development</span><span>HTML &amp; CSS</span><span>JavaScript</span><span>Three.js</span></div></section>
-<section class="row" id="projects"><h2><em>03</em>Project ideas</h2><div>
-<!-- Editable concepts: replace each details block when a project is ready. -->
-<details><summary>NFT gallery</summary><p>A 3D room where you could hang NFTs from a wallet, rearrange the walls and share a walk-through with friends.</p></details>
-<details><summary>Wallet activity</summary><p>A timeline that would translate crypto transactions into plain language, with a link to each original record.</p></details>
-<details><summary>Vibe coding lab</summary><p>A playground for comparing AI-generated sketches side by side. Change one phrase in a prompt and see how the animation changes.</p></details>
+<div class="bar mono"><a href="#projects">↓ &nbsp; Selected work</a><div class="caption"><svg width="26" height="20" viewBox="0 0 26 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M8 6C-4 9 3 16 13 16S30 9 18 6M9 12l4 4-4 4"/></svg>Drag to rotate <button aria-label="Pause motion">Ⅱ</button></div></div>
+<section class="row" id="projects"><h2><em>01</em>Work</h2><div>
+<a class="project" href="https://x.com/mosfik_eth/status/2129080986696831373">
+<svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="11" rx="17" ry="7"/><path d="M7 11v25a17 7 0 0 0 34 0V11M7 23a17 7 0 0 0 34 0"/><path stroke="#ff551b" stroke-width="3" d="M14 22l2 1m-2 11 2 1"/></svg>
+<h3>TapeDB</h3><p>A local-first database that syncs through TapeRelay. Each write is signed so you can check whether a record has changed.</p><em>↗</em></a>
+<a class="project" href="https://x.com/mosfik_eth/status/2130097349481623822">
+<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 6h34v15M5 6v33h16M5 15h34M12 23h8m-8 7h5"/><circle cx="32" cy="31" r="9"/><path stroke="#ff551b" stroke-width="3" d="M39 38l5 5"/></svg>
+<h3>TapeIndex</h3><p>Search TapeOut sites in English, Chinese or by tape:// address. TapeDB powers the index so your browser can verify each listing.</p><em>↗</em></a>
+<a class="project" href="https://x.com/mosfik_eth/status/2131341396716245149">
+<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M3 16h10M3 32h10M13 9h7a15 15 0 0 1 0 30h-7ZM43 24h4"/><circle stroke="#ff551b" stroke-width="2.5" cx="39" cy="24" r="4"/></svg>
+<h3>TapeSynth</h3><p>Turn a truth table into a circuit made of NAND gates. Flip inputs, inspect waveforms and test every input combination in the browser.</p><em>↗</em></a>
+<a class="note" href="https://x.com/TapeOutCF/status/2132813917810467012">TapeOut Community Foundation selected TapeDB for its TapeRelay open-source program. ↗</a>
 </div></section>
-<section class="row" id="contact"><h2><em>04</em>Contact</h2><a href="https://x.com/mosfik_eth">@mosfik_eth on X <em>↗</em></a></section></main>
-<footer class="mono">© Mosfikur<a href="#top">Back to top ↑</a></footer>
+<section class="row" id="about"><h2><em>02</em>About</h2><div><p class="bio">I work on storage, search and circuit design for the decentralized web. I also write about how circuits become NFTs and share experiments with AI agents.</p>
+<a class="note" href="https://x.com/mosfik_eth/status/2132765454175506712">Read about circuit NFTs ↗</a> &nbsp; <a class="note" href="https://x.com/mosfik_eth/status/2133776210232746432">Watch how I bought DeepSeek credits for Hermes ↗</a></div></section>
+<section class="row" id="skills"><h2><em>03</em>Skills</h2><div class="skills"><span>Local-first databases</span><span>Full-text search</span><span>Merkle proofs</span><span>Circuit simulation</span><span>Vibe coding</span></div></section>
+<section class="row" id="contact"><h2><em>04</em>Contact</h2><div><a href="https://x.com/mosfik_eth">@mosfik_eth <em>↗</em></a><a href="https://t.me/mosfik_eth">Telegram <em>↗</em></a></div></section></main>
+<footer class="mono">© Mosfikur Rahman<a href="#top">Back to top ↑</a></footer>
 <script src="three.min.js"></script><script src="avatar.js"></script></body></html>
